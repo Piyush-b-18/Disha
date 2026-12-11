@@ -1,0 +1,35 @@
+{
+    "name": "Disha — Sunrise Path",
+    "short_name": "Disha",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#06302A",
+    "theme_color": "#178A5B",
+    "description": "Disha — Sunrise Path career guidance for Class 9–12 students in English, Hindi, and Marathi.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
